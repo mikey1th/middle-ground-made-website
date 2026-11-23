@@ -271,6 +271,13 @@ const snippets =[
         text: "By perseverance the snail reached the ark.",
         id: 39
     
+    },
+
+    {
+        
+        text: "Nihilism is a psyop.",
+        id: 40
+    
     }
 
 
