@@ -3,7 +3,7 @@
 title: "Doom Fodder"
 date: "12.26"
 number: "118"
-entry: 117
+entry: 118
 year: 2026
 volume: 2
 layout: ../../components/open-notes-layouts.astro
