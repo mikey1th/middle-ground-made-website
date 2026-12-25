@@ -43,6 +43,7 @@ const snippets =[
     {
         text: "Run the mut.",
         openNote: "/open-notes-archive/run-the-mutt/",
+        design: "/compendium/#entry-228",
         id: 7
     },
 
@@ -76,7 +77,8 @@ const snippets =[
 
     {  
         text: "In but not of.",
-         id: 12
+        design: "/compendium/#entry-230",
+        id: 12
     },
 
 
@@ -278,7 +280,16 @@ const snippets =[
         text: "Nihilism is a psyop.",
         id: 40
     
+    },
+
+    {
+        
+        text: "Follow the flow.",
+        design: "/compendium/#entry-232",
+        id: 41
+    
     }
+
 
 
 
