@@ -5,8 +5,9 @@ import Navigation from '../components/navigation.astro'
 import ContextSectionFooter from '../components/context-section-footer.astro';
 import PageWrapper from '../components/page-wrapper.astro';
 import ContextSection from '../components/context-section.astro';
-import ContextSectionNoPadding from '../components/context-section-no-padding.astro';
-import OpenNotesVolumeOneLinks from '../components/open-notes-volume-one-links.astro';
+import OpenNotes2025Links from '../components/open-notes-2025-links.astro';
+import OpenNotes2026Links from '../components/open-notes-2026-links.astro';
+
 import BackButton from '../components/back-button.astro';
 
 const files = import.meta.glob('../pages/open-notes-archive/*.md');
@@ -49,17 +50,19 @@ const pageTitle = "Open Notes — Middle Ground Made"
             </ContextSection>
 
             <ContextSection>
-            <OpenNotesVolumeOneLinks/>  
+            <OpenNotes2026Links/>  
+            </ContextSection>
 
+            <ContextSection>
+            <OpenNotes2025Links/>  
             <BackButton/>
-
             </ContextSection>
 
             <ContextSectionFooter/>
         </PageWrapper>
         
     </body>
-<html/>
+</html>
 
 
 
@@ -80,4 +83,5 @@ const pageTitle = "Open Notes — Middle Ground Made"
 
 
 </style>
+
 
