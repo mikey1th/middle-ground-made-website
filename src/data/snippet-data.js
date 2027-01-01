@@ -288,6 +288,16 @@ const snippets =[
         design: "/compendium/#entry-232",
         id: 41
     
+    },
+
+
+    {
+        
+        text: "Heirlooms are objects with enduring transcendant value.",
+        design: "/compendium/#entry-233",
+        openNote: "/open-notes-archive/heirlooms/",
+        id: 43
+    
     }
 
 
